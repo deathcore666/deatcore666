@@ -1,4 +1,4 @@
-### Hi, I'm Sanjar 
+### Sanjar Kuliev
 
 **Node.js / NestJS Engineer** focused on building scalable backend systems and full-stack applications.
 
