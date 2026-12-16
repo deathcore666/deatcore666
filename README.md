@@ -20,6 +20,3 @@ I have 5+ years of experience working with:
 Looking for **remote** Node.js / NestJS / Full-Stack roles.
 
 **Contact**: [fr.niez@gmail.com](mailto:fr.niez@gmail.com) · [Telegram](https://t.me/aaab234) · [LinkedIn](https://linkedin.com/in/the-sanjar-kuliev)
-# deathcore666
-# deathcore666
-# deathcore666
